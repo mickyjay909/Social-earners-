@@ -1,0 +1,214 @@
+social-earning-site/
+│
+├── index.html        (Login / Register)
+├── dashboard.html
+├── tasks.html
+├── withdraw.html
+├── referral.html
+│
+├── css/
+│   └── style.css
+│
+└── js/
+    └── app.js
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #F3F5F4;
+  color: #121212;
+}
+
+.container {
+  max-width: 420px;
+  margin: 50px auto;
+  background: #FFFFFF;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+h1, h2 {
+  color: #0B5D3B;
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+button, a.btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #0B5D3B;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+button:hover, a.btn:hover {
+  background: #094F33;
+}
+
+.gold {
+  border: 2px solid #C9A24D;
+  background: #0B5D3B;
+}
+
+.nav a {
+  display: block;
+  margin: 10px 0;
+  text-decoration: none;
+  color: #0B5D3B;
+  font-weight: 600;
+}
+
+.task {
+  padding: 15px;
+  border-radius: 12px;
+  border-top: 3px solid #C9A24D;
+  margin-bottom: 15px;
+  background: #fff;
+}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Social Earning Site - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Social Earning Site</h1>
+
+  <input type="text" placeholder="Username">
+  <input type="password" placeholder="Password">
+
+  <button onclick="login()">Login</button>
+  <p style="text-align:center;">or</p>
+  <button>Create Account</button>
+</div>
+
+<script>
+function login() {
+  window.location.href = "dashboard.html";
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Dashboard</h2>
+  <p><strong>Wallet Balance:</strong> ₦0</p>
+  <p><strong>Referral Earnings:</strong> ₦0</p>
+
+  <div class="nav">
+    <a href="tasks.html">Go to Tasks</a>
+    <a href="withdraw.html">Withdraw</a>
+    <a href="referral.html">Referral Page</a>
+    <a href="index.html">Logout</a>
+  </div>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Available Tasks</h2>
+
+  <div class="task">
+    <p>Join WhatsApp Group — <strong>₦50</strong></p>
+    <a href="https://chat.whatsapp.com/FhRRLymsYpUAux2ZK4ngsB" target="_blank" class="btn">Join Group</a>
+    <button>Submit Proof</button>
+  </div>
+
+  <div class="task">
+    <p>More tasks coming soon…</p>
+  </div>
+
+  <a href="dashboard.html" class="btn">Back to Dashboard</a>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Withdraw</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Withdraw Funds</h2>
+
+  <p>Minimum Withdrawal: <strong>₦1,500</strong></p>
+
+  <input type="text" placeholder="Bank Name">
+  <input type="text" placeholder="Account Number">
+  <input type="text" placeholder="Account Name">
+
+  <button class="gold">Withdraw</button>
+
+  <a href="dashboard.html" class="btn">Back</a>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Referral</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Referral Program</h2>
+
+  <p>Earn <strong>₦50</strong> per referral</p>
+
+  <input type="text" value="https://socialearningsite.com/?ref=USERNAME" readonly>
+
+  <button onclick="copyLink()">Copy Referral Link</button>
+
+  <a href="dashboard.html" class="btn">Back</a>
+</div>
+
+<script>
+function copyLink() {
+  alert("Referral link copied!");
+}
+</script>
+
+</body>
+</html>
